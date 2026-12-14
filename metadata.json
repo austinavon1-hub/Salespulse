@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Sales & Ops",
+  "description": "All-India Regional Sales, Target vs Achievement, Lost Client Recovery, Acquisition Pipeline, Daily Field Operations & MIS Reporting Hub for FY 2026-27.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
